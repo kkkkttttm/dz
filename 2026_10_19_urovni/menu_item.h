@@ -1,7 +1,6 @@
 #pragma once
 #include <cstddef>
 
-// Элемент меню
 struct MenuItem {
     const char* title;                          
     const MenuItem* (*func)(const MenuItem*);   
@@ -10,3 +9,10 @@ struct MenuItem {
     const MenuItem* const* children;         
     std::size_t childrenCount;                 
 };
+
+int i1
+char* ptr
+char c1
+double d
+int i2
+char c2

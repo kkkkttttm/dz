@@ -6,7 +6,7 @@ extern const MenuItem russianart;
 extern const MenuItem back;
 
 extern const MenuItem russianartists;
-extern const MenuItem russianmusucians;
+extern const MenuItem russianmusicians;
 extern const MenuItem backtomainmenu;
 
 extern const MenuItem artistsRublev;

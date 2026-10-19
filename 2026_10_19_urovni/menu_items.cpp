@@ -22,7 +22,7 @@ const std::size_t musiciansSize = sizeof(musiciansChildren) / sizeof(musiciansCh
 
 const MenuItem mainMenu  = { nullptr, showMenu, nullptr, mainChildren, mainSize };
 const MenuItem russianart = { "Искусство России", showMenu, &mainMenu, artChildren, artSize };
-const MenuItem lieDown   = { "Выйти", exitProgram, &mainMenu };
+const MenuItem back   = { "Выйти", exitProgram, &mainMenu };
 
 const MenuItem russianartists  = { "Русские художники", showMenu, &russianart, artistsChildren, artistsSize };
 const MenuItem russianmusicians = { "Русские музыканты", showMenu, &russianart, musiciansChildren, musiciansSize };
